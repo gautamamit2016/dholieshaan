@@ -416,6 +416,3 @@ For questions or issues, refer to the troubleshooting section or contact web dev
 - Performance optimized
 
 **Ready to make your events unforgettable! 🥁**
-# dholieshaan
-# dholieshaan
-# dholieshaan
